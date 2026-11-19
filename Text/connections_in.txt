@@ -1,5 +1,5 @@
--- ⭐️ BACAP Connections 76 ⭐
--- Requires an effect: Anti-gravity generator, Performance-enhancing drugs, hopping mad, The ghastly eyes
--- Multi-requirements: Slabs for days, Yay! I got my wood!, Creepers and withers, Plane Walker
--- Renamed Advancements: Help! I've been framed!, Scientific Inaccuracy, All Aboard!, Stepping on Legos
--- Not a BACAP 1.0 advancement: Statistics, Chartreuse!, Uh Oh, A Suspicious Advancement
+-- ⭐️ BACAP Connections 77 ⭐
+-- Craft or collect all forms of _______: Purpurfect!, Blackstonehenge, Fake fortress, Tuff Stuff
+-- 2 Criteria: Chartreuse!, Creepers and Withers, We're in the endgame now, Curses!
+-- 1.21 advancements: Truly an all-purpose tool, The wicked witch of the west, Impiled, Classic Cartoon Comedy
+-- Has 'Stone' in the name: Super Challenges Milestone, meet the flintstones, Chestful of cobblestone, Redstone
